@@ -4,9 +4,9 @@
     <meta charset="<?php bloginfo('charset'); ?>">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#4ecdc4">
-    <meta name="msapplication-navbutton-color" content="#4ecdc4">
-    <meta name="apple-mobile-web-app-status-bar-style" content="#4ecdc4">
+    <meta name="theme-color" content="#1967d2">
+    <meta name="msapplication-navbutton-color" content="#1967d2">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#1967d2">
     
     <?php wp_head(); ?>
 </head>
@@ -25,12 +25,20 @@
         <div class="container">
             <div></div>
             <div class="social-icons">
-                <a href="#" target="_blank" aria-label="Facebook">
-                    <i class="fa-brands fa-facebook-f"></i>
-                </a>
-                <a href="#" target="_blank" aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                </a>
+                <?php 
+                $facebook = std_get_option('facebook_url');
+                $linkedin = std_get_option('linkedin_url');
+                ?>
+                <?php if ($facebook) : ?>
+                    <a href="<?php echo esc_url($facebook); ?>" target="_blank" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                <?php endif; ?>
+                <?php if ($linkedin) : ?>
+                    <a href="<?php echo esc_url($linkedin); ?>" target="_blank" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                <?php endif; ?>
             </div>
         </div>
     </div>
@@ -39,7 +47,11 @@
     <nav class="main-nav">
         <div class="container">
             <a href="<?php echo esc_url(home_url('/')); ?>" class="logo">
-                <img src="<?php echo STD_URI; ?>/assets/images/logo.png" alt="<?php bloginfo('name'); ?>" width="180">
+                <?php 
+                $logo = std_get_option('site_logo');
+                if ($logo) : ?>
+                    <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php bloginfo('name'); ?>" width="180">
+                <?php endif; ?>
             </a>
             
             <?php

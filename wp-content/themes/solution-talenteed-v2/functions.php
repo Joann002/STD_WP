@@ -1,6 +1,6 @@
 <?php
 /**
- * Solution Talenteed V2 Theme Functions
+ * Solution Talenteed Theme Functions
  */
 
 if (!defined('ABSPATH')) exit;
@@ -8,6 +8,9 @@ if (!defined('ABSPATH')) exit;
 define('STD_VERSION', '2.0.0');
 define('STD_DIR', get_template_directory());
 define('STD_URI', get_template_directory_uri());
+
+// Inclure la configuration du thème
+require_once STD_DIR . '/theme-config.php';
 
 /**
  * Theme Setup
@@ -19,8 +22,8 @@ function std_theme_setup() {
     add_theme_support('custom-logo');
     
     register_nav_menus([
-        'primary' => __('Menu Principal', 'solution-talenteed-v2'),
-        'footer'  => __('Menu Footer', 'solution-talenteed-v2'),
+        'primary' => __('Menu Principal', 'solution-talenteed'),
+        'footer'  => __('Menu Footer', 'solution-talenteed'),
     ]);
 }
 add_action('after_setup_theme', 'std_theme_setup');
@@ -37,6 +40,8 @@ function std_enqueue_assets() {
     
     // Theme Styles
     wp_enqueue_style('std-modern-style', STD_URI . '/assets/css/modern-style.css', [], STD_VERSION);
+    wp_enqueue_style('std-modern-responsive', STD_URI . '/assets/css/modern-responsive.css', ['std-modern-style'], STD_VERSION);
+    wp_enqueue_style('std-modern-pages', STD_URI . '/assets/css/modern-pages.css', ['std-modern-style'], STD_VERSION);
     
     // Theme Script
     wp_enqueue_script('std-modern-script', STD_URI . '/assets/js/modern-script.js', [], STD_VERSION, true);
@@ -55,6 +60,18 @@ if (function_exists('acf_add_options_page')) {
         'redirect'   => false,
         'icon_url'   => 'dashicons-admin-customizer',
         'position'   => 2,
+    ]);
+    
+    acf_add_options_sub_page([
+        'page_title'  => 'Informations de Contact',
+        'menu_title'  => 'Contact',
+        'parent_slug' => 'theme-options',
+    ]);
+    
+    acf_add_options_sub_page([
+        'page_title'  => 'Réseaux Sociaux',
+        'menu_title'  => 'Réseaux Sociaux',
+        'parent_slug' => 'theme-options',
     ]);
 }
 
@@ -87,6 +104,17 @@ class STD_Nav_Walker extends Walker_Nav_Menu {
         
         $output .= '</a>';
     }
+}
+
+/**
+ * Helper: Get Theme Option
+ */
+function std_get_option($field, $default = '') {
+    if (function_exists('get_field')) {
+        $value = get_field($field, 'option');
+        return $value ? $value : $default;
+    }
+    return $default;
 }
 
 /**
