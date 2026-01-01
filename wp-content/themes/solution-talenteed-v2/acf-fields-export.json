@@ -1,0 +1,648 @@
+[
+    {
+        "key": "group_homepage_v2",
+        "title": "Page d'Accueil V2",
+        "fields": [
+            {
+                "key": "field_hero_badge",
+                "label": "Badge Hero",
+                "name": "hero_badge",
+                "type": "text",
+                "default_value": "Solution Talenteed"
+            },
+            {
+                "key": "field_hero_title",
+                "label": "Titre Principal",
+                "name": "hero_title",
+                "type": "text",
+                "default_value": "Nous accompagnons la performance humaine de votre organisation"
+            },
+            {
+                "key": "field_hero_subtitle",
+                "label": "Sous-titre Hero",
+                "name": "hero_subtitle",
+                "type": "text",
+                "default_value": "Conseil RH | Recrutement | Digital & Automatisation | Optimisation"
+            },
+            {
+                "key": "field_hero_button_1_text",
+                "label": "Texte Bouton 1",
+                "name": "hero_button_1_text",
+                "type": "text",
+                "default_value": "Nous contacter"
+            },
+            {
+                "key": "field_hero_button_1_url",
+                "label": "URL Bouton 1",
+                "name": "hero_button_1_url",
+                "type": "url",
+                "default_value": "/contact"
+            },
+            {
+                "key": "field_hero_button_2_text",
+                "label": "Texte Bouton 2",
+                "name": "hero_button_2_text",
+                "type": "text",
+                "default_value": "Nos services"
+            },
+            {
+                "key": "field_hero_button_2_url",
+                "label": "URL Bouton 2",
+                "name": "hero_button_2_url",
+                "type": "url",
+                "default_value": "/services"
+            },
+            {
+                "key": "field_challenges_title",
+                "label": "Titre Section Défis",
+                "name": "challenges_title",
+                "type": "text",
+                "default_value": "Nous comprenons vos défis"
+            },
+            {
+                "key": "field_challenges_subtitle",
+                "label": "Sous-titre Section Défis",
+                "name": "challenges_subtitle",
+                "type": "text",
+                "default_value": "Nous vous accompagnons dans vos enjeux de performance humaine"
+            },
+            {
+                "key": "field_challenge_1_icon",
+                "label": "Icône Défi 1",
+                "name": "challenge_1_icon",
+                "type": "text",
+                "default_value": "fas fa-users"
+            },
+            {
+                "key": "field_challenge_1_title",
+                "label": "Titre Défi 1",
+                "name": "challenge_1_title",
+                "type": "text",
+                "default_value": "Recrutement"
+            },
+            {
+                "key": "field_challenge_1_description",
+                "label": "Description Défi 1",
+                "name": "challenge_1_description",
+                "type": "textarea",
+                "default_value": "Identifier et attirer les meilleurs talents pour votre organisation avec des méthodes éprouvées"
+            },
+            {
+                "key": "field_challenge_2_icon",
+                "label": "Icône Défi 2",
+                "name": "challenge_2_icon",
+                "type": "text",
+                "default_value": "fas fa-chart-line"
+            },
+            {
+                "key": "field_challenge_2_title",
+                "label": "Titre Défi 2",
+                "name": "challenge_2_title",
+                "type": "text",
+                "default_value": "Performance"
+            },
+            {
+                "key": "field_challenge_2_description",
+                "label": "Description Défi 2",
+                "name": "challenge_2_description",
+                "type": "textarea",
+                "default_value": "Optimiser la performance individuelle et collective de vos équipes grâce à nos outils d'évaluation"
+            },
+            {
+                "key": "field_challenge_3_icon",
+                "label": "Icône Défi 3",
+                "name": "challenge_3_icon",
+                "type": "text",
+                "default_value": "fas fa-cogs"
+            },
+            {
+                "key": "field_challenge_3_title",
+                "label": "Titre Défi 3",
+                "name": "challenge_3_title",
+                "type": "text",
+                "default_value": "Transformation"
+            },
+            {
+                "key": "field_challenge_3_description",
+                "label": "Description Défi 3",
+                "name": "challenge_3_description",
+                "type": "textarea",
+                "default_value": "Accompagner votre transformation digitale et organisationnelle avec une approche personnalisée"
+            },
+            {
+                "key": "field_services_title",
+                "label": "Titre Section Services",
+                "name": "services_title",
+                "type": "text",
+                "default_value": "Nos services"
+            },
+            {
+                "key": "field_services_subtitle",
+                "label": "Sous-titre Section Services",
+                "name": "services_subtitle",
+                "type": "text",
+                "default_value": "Des solutions adaptées à vos besoins spécifiques"
+            },
+            {
+                "key": "field_service_1_icon",
+                "label": "Icône Service 1",
+                "name": "service_1_icon",
+                "type": "text",
+                "default_value": "fas fa-search"
+            },
+            {
+                "key": "field_service_1_title",
+                "label": "Titre Service 1",
+                "name": "service_1_title",
+                "type": "text",
+                "default_value": "Conseil RH"
+            },
+            {
+                "key": "field_service_1_description",
+                "label": "Description Service 1",
+                "name": "service_1_description",
+                "type": "textarea",
+                "default_value": "Stratégie RH, audit organisationnel, accompagnement au changement et optimisation des processus"
+            },
+            {
+                "key": "field_service_1_link_text",
+                "label": "Texte Lien Service 1",
+                "name": "service_1_link_text",
+                "type": "text",
+                "default_value": "En savoir plus"
+            },
+            {
+                "key": "field_service_1_link_url",
+                "label": "URL Lien Service 1",
+                "name": "service_1_link_url",
+                "type": "url",
+                "default_value": "/services/conseil-rh"
+            },
+            {
+                "key": "field_service_2_icon",
+                "label": "Icône Service 2",
+                "name": "service_2_icon",
+                "type": "text",
+                "default_value": "fas fa-user-tie"
+            },
+            {
+                "key": "field_service_2_title",
+                "label": "Titre Service 2",
+                "name": "service_2_title",
+                "type": "text",
+                "default_value": "Talent Management"
+            },
+            {
+                "key": "field_service_2_description",
+                "label": "Description Service 2",
+                "name": "service_2_description",
+                "type": "textarea",
+                "default_value": "Recrutement, évaluation, développement des compétences et gestion des carrières"
+            },
+            {
+                "key": "field_service_2_link_text",
+                "label": "Texte Lien Service 2",
+                "name": "service_2_link_text",
+                "type": "text",
+                "default_value": "En savoir plus"
+            },
+            {
+                "key": "field_service_2_link_url",
+                "label": "URL Lien Service 2",
+                "name": "service_2_link_url",
+                "type": "url",
+                "default_value": "/services/talent-management"
+            },
+            {
+                "key": "field_cta_title",
+                "label": "Titre CTA",
+                "name": "cta_title",
+                "type": "text",
+                "default_value": "Pourquoi nous faire confiance ?"
+            },
+            {
+                "key": "field_cta_description",
+                "label": "Description CTA",
+                "name": "cta_description",
+                "type": "textarea",
+                "default_value": "Plus de 15 ans d'expérience dans l'accompagnement des organisations dans leur transformation RH et digitale. Nous avons aidé des centaines d'entreprises à optimiser leur performance humaine."
+            },
+            {
+                "key": "field_cta_stat_number",
+                "label": "Nombre Statistique",
+                "name": "cta_stat_number",
+                "type": "text",
+                "default_value": "15"
+            },
+            {
+                "key": "field_cta_stat_label",
+                "label": "Label Statistique",
+                "name": "cta_stat_label",
+                "type": "text",
+                "default_value": "Années d'expérience"
+            },
+            {
+                "key": "field_cta_button_text",
+                "label": "Texte Bouton CTA",
+                "name": "cta_button_text",
+                "type": "text",
+                "default_value": "Prendre rendez-vous"
+            },
+            {
+                "key": "field_cta_button_url",
+                "label": "URL Bouton CTA",
+                "name": "cta_button_url",
+                "type": "url",
+                "default_value": "/contact"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "front-page.php"
+                }
+            ]
+        ]
+    },
+    {
+        "key": "group_skillsplanq_page",
+        "title": "Page SkillsPlanq",
+        "fields": [
+            {
+                "key": "field_sp_hero_badge",
+                "label": "Badge Hero",
+                "name": "sp_hero_badge",
+                "type": "text",
+                "default_value": "Développement Digital - Luxembourg"
+            },
+            {
+                "key": "field_sp_hero_title",
+                "label": "Titre Principal",
+                "name": "sp_hero_title",
+                "type": "text",
+                "default_value": "SkillsPlanq"
+            },
+            {
+                "key": "field_sp_hero_description",
+                "label": "Description Hero",
+                "name": "sp_hero_description",
+                "type": "textarea",
+                "default_value": "En tant qu'entreprise de conseil, SkillsPlanq vous aide à développer des solutions plus de nouveau SkillsPlanq pour développer les compétences de vos équipes."
+            },
+            {
+                "key": "field_sp_hero_button_text",
+                "label": "Texte Bouton Hero",
+                "name": "sp_hero_button_text",
+                "type": "text",
+                "default_value": "Découvrir SkillsPlanq"
+            },
+            {
+                "key": "field_sp_hero_button_url",
+                "label": "URL Bouton Hero",
+                "name": "sp_hero_button_url",
+                "type": "url",
+                "default_value": "/contact"
+            },
+            {
+                "key": "field_sp_what_title",
+                "label": "Titre 'Qu'est-ce que'",
+                "name": "sp_what_title",
+                "type": "text",
+                "default_value": "Qu'est-ce que SkillsPlanq ?"
+            },
+            {
+                "key": "field_sp_what_description",
+                "label": "Description 'Qu'est-ce que'",
+                "name": "sp_what_description",
+                "type": "textarea",
+                "default_value": "SkillsPlanq est une plateforme de gestion des compétences qui permet aux entreprises de développer et d'optimiser les talents de leurs équipes."
+            },
+            {
+                "key": "field_sp_feature_1_number",
+                "label": "Numéro Fonctionnalité 1",
+                "name": "sp_feature_1_number",
+                "type": "text",
+                "default_value": "1"
+            },
+            {
+                "key": "field_sp_feature_1_title",
+                "label": "Titre Fonctionnalité 1",
+                "name": "sp_feature_1_title",
+                "type": "text",
+                "default_value": "Diagnostic Audience"
+            },
+            {
+                "key": "field_sp_feature_1_description",
+                "label": "Description Fonctionnalité 1",
+                "name": "sp_feature_1_description",
+                "type": "textarea",
+                "default_value": "Évaluez et analysez les compétences de vos équipes avec nos outils de diagnostic avancés."
+            },
+            {
+                "key": "field_sp_feature_2_number",
+                "label": "Numéro Fonctionnalité 2",
+                "name": "sp_feature_2_number",
+                "type": "text",
+                "default_value": "2"
+            },
+            {
+                "key": "field_sp_feature_2_title",
+                "label": "Titre Fonctionnalité 2",
+                "name": "sp_feature_2_title",
+                "type": "text",
+                "default_value": "Planification"
+            },
+            {
+                "key": "field_sp_feature_2_description",
+                "label": "Description Fonctionnalité 2",
+                "name": "sp_feature_2_description",
+                "type": "textarea",
+                "default_value": "Planifiez le développement des compétences avec des parcours personnalisés et adaptés."
+            },
+            {
+                "key": "field_sp_feature_3_number",
+                "label": "Numéro Fonctionnalité 3",
+                "name": "sp_feature_3_number",
+                "type": "text",
+                "default_value": "3"
+            },
+            {
+                "key": "field_sp_feature_3_title",
+                "label": "Titre Fonctionnalité 3",
+                "name": "sp_feature_3_title",
+                "type": "text",
+                "default_value": "Accompagnement"
+            },
+            {
+                "key": "field_sp_feature_3_description",
+                "label": "Description Fonctionnalité 3",
+                "name": "sp_feature_3_description",
+                "type": "textarea",
+                "default_value": "Bénéficiez d'un accompagnement personnalisé tout au long du processus de développement."
+            },
+            {
+                "key": "field_sp_accompagnement_title",
+                "label": "Titre Accompagnement",
+                "name": "sp_accompagnement_title",
+                "type": "text",
+                "default_value": "Notre accompagnement"
+            },
+            {
+                "key": "field_sp_acc_1_icon",
+                "label": "Icône Accompagnement 1",
+                "name": "sp_acc_1_icon",
+                "type": "text",
+                "default_value": "fas fa-chart-bar"
+            },
+            {
+                "key": "field_sp_acc_1_title",
+                "label": "Titre Accompagnement 1",
+                "name": "sp_acc_1_title",
+                "type": "text",
+                "default_value": "Diagnostic initial"
+            },
+            {
+                "key": "field_sp_acc_1_description",
+                "label": "Description Accompagnement 1",
+                "name": "sp_acc_1_description",
+                "type": "textarea",
+                "default_value": "Analyse complète des compétences existantes et identification des besoins."
+            },
+            {
+                "key": "field_sp_acc_2_icon",
+                "label": "Icône Accompagnement 2",
+                "name": "sp_acc_2_icon",
+                "type": "text",
+                "default_value": "fas fa-road"
+            },
+            {
+                "key": "field_sp_acc_2_title",
+                "label": "Titre Accompagnement 2",
+                "name": "sp_acc_2_title",
+                "type": "text",
+                "default_value": "Cartographie des compétences"
+            },
+            {
+                "key": "field_sp_acc_2_description",
+                "label": "Description Accompagnement 2",
+                "name": "sp_acc_2_description",
+                "type": "textarea",
+                "default_value": "Création d'une cartographie détaillée des compétences de votre organisation."
+            },
+            {
+                "key": "field_sp_acc_3_icon",
+                "label": "Icône Accompagnement 3",
+                "name": "sp_acc_3_icon",
+                "type": "text",
+                "default_value": "fas fa-graduation-cap"
+            },
+            {
+                "key": "field_sp_acc_3_title",
+                "label": "Titre Accompagnement 3",
+                "name": "sp_acc_3_title",
+                "type": "text",
+                "default_value": "Plan de développement"
+            },
+            {
+                "key": "field_sp_acc_3_description",
+                "label": "Description Accompagnement 3",
+                "name": "sp_acc_3_description",
+                "type": "textarea",
+                "default_value": "Élaboration d'un plan de développement personnalisé pour chaque collaborateur."
+            },
+            {
+                "key": "field_sp_acc_4_icon",
+                "label": "Icône Accompagnement 4",
+                "name": "sp_acc_4_icon",
+                "type": "text",
+                "default_value": "fas fa-users-cog"
+            },
+            {
+                "key": "field_sp_acc_4_title",
+                "label": "Titre Accompagnement 4",
+                "name": "sp_acc_4_title",
+                "type": "text",
+                "default_value": "Suivi & Évaluation"
+            },
+            {
+                "key": "field_sp_acc_4_description",
+                "label": "Description Accompagnement 4",
+                "name": "sp_acc_4_description",
+                "type": "textarea",
+                "default_value": "Suivi continu des progrès et évaluation de l'efficacité des formations."
+            },
+            {
+                "key": "field_sp_acc_5_icon",
+                "label": "Icône Accompagnement 5",
+                "name": "sp_acc_5_icon",
+                "type": "text",
+                "default_value": "fas fa-certificate"
+            },
+            {
+                "key": "field_sp_acc_5_title",
+                "label": "Titre Accompagnement 5",
+                "name": "sp_acc_5_title",
+                "type": "text",
+                "default_value": "Certification"
+            },
+            {
+                "key": "field_sp_acc_5_description",
+                "label": "Description Accompagnement 5",
+                "name": "sp_acc_5_description",
+                "type": "textarea",
+                "default_value": "Validation des acquis et certification des nouvelles compétences."
+            },
+            {
+                "key": "field_sp_acc_6_icon",
+                "label": "Icône Accompagnement 6",
+                "name": "sp_acc_6_icon",
+                "type": "text",
+                "default_value": "fas fa-chart-line"
+            },
+            {
+                "key": "field_sp_acc_6_title",
+                "label": "Titre Accompagnement 6",
+                "name": "sp_acc_6_title",
+                "type": "text",
+                "default_value": "Reporting"
+            },
+            {
+                "key": "field_sp_acc_6_description",
+                "label": "Description Accompagnement 6",
+                "name": "sp_acc_6_description",
+                "type": "textarea",
+                "default_value": "Rapports détaillés sur l'évolution des compétences et le ROI de la formation."
+            },
+            {
+                "key": "field_sp_benefits_title",
+                "label": "Titre Bénéfices",
+                "name": "sp_benefits_title",
+                "type": "text",
+                "default_value": "Bénéfices pour votre entreprise"
+            },
+            {
+                "key": "field_sp_benefit_1_icon",
+                "label": "Icône Bénéfice 1",
+                "name": "sp_benefit_1_icon",
+                "type": "text",
+                "default_value": "fas fa-rocket"
+            },
+            {
+                "key": "field_sp_benefit_1_title",
+                "label": "Titre Bénéfice 1",
+                "name": "sp_benefit_1_title",
+                "type": "text",
+                "default_value": "Développement des compétences"
+            },
+            {
+                "key": "field_sp_benefit_1_description",
+                "label": "Description Bénéfice 1",
+                "name": "sp_benefit_1_description",
+                "type": "textarea",
+                "default_value": "Accélérez le développement des compétences de vos équipes avec des outils modernes."
+            },
+            {
+                "key": "field_sp_benefit_2_icon",
+                "label": "Icône Bénéfice 2",
+                "name": "sp_benefit_2_icon",
+                "type": "text",
+                "default_value": "fas fa-eye"
+            },
+            {
+                "key": "field_sp_benefit_2_title",
+                "label": "Titre Bénéfice 2",
+                "name": "sp_benefit_2_title",
+                "type": "text",
+                "default_value": "Visibilité sur les talents"
+            },
+            {
+                "key": "field_sp_benefit_2_description",
+                "label": "Description Bénéfice 2",
+                "name": "sp_benefit_2_description",
+                "type": "textarea",
+                "default_value": "Obtenez une visibilité complète sur les talents et compétences de votre organisation."
+            },
+            {
+                "key": "field_sp_benefit_3_icon",
+                "label": "Icône Bénéfice 3",
+                "name": "sp_benefit_3_icon",
+                "type": "text",
+                "default_value": "fas fa-sync"
+            },
+            {
+                "key": "field_sp_benefit_3_title",
+                "label": "Titre Bénéfice 3",
+                "name": "sp_benefit_3_title",
+                "type": "text",
+                "default_value": "Fidélisation des talents"
+            },
+            {
+                "key": "field_sp_benefit_3_description",
+                "label": "Description Bénéfice 3",
+                "name": "sp_benefit_3_description",
+                "type": "textarea",
+                "default_value": "Fidélisez vos meilleurs éléments en investissant dans leur développement professionnel."
+            },
+            {
+                "key": "field_sp_benefit_4_icon",
+                "label": "Icône Bénéfice 4",
+                "name": "sp_benefit_4_icon",
+                "type": "text",
+                "default_value": "fas fa-medal"
+            },
+            {
+                "key": "field_sp_benefit_4_title",
+                "label": "Titre Bénéfice 4",
+                "name": "sp_benefit_4_title",
+                "type": "text",
+                "default_value": "Compétitivité"
+            },
+            {
+                "key": "field_sp_benefit_4_description",
+                "label": "Description Bénéfice 4",
+                "name": "sp_benefit_4_description",
+                "type": "textarea",
+                "default_value": "Renforcez la compétitivité de votre entreprise grâce à des équipes plus qualifiées."
+            },
+            {
+                "key": "field_sp_cta_title",
+                "label": "Titre CTA Final",
+                "name": "sp_cta_title",
+                "type": "text",
+                "default_value": "Prêt à développer les compétences de vos équipes ?"
+            },
+            {
+                "key": "field_sp_cta_description",
+                "label": "Description CTA Final",
+                "name": "sp_cta_description",
+                "type": "textarea",
+                "default_value": "Contactez-nous pour découvrir comment SkillsPlanq peut transformer votre approche du développement des compétences."
+            },
+            {
+                "key": "field_sp_cta_button_text",
+                "label": "Texte Bouton CTA Final",
+                "name": "sp_cta_button_text",
+                "type": "text",
+                "default_value": "Demander une démonstration"
+            },
+            {
+                "key": "field_sp_cta_button_url",
+                "label": "URL Bouton CTA Final",
+                "name": "sp_cta_button_url",
+                "type": "url",
+                "default_value": "/contact"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-skillsplanq.php"
+                }
+            ]
+        ]
+    }
+]
